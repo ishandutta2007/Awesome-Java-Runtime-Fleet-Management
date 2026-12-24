@@ -150,3 +150,12 @@ Thank you for exploring **Awesome Java Runtime & Fleet Management**! If you find
 - 📢 **Sharing** it with your team and the Java community
 
 If you'd like to support my open-source work further, you can [buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007).
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Java-Runtime-Fleet-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Java-Runtime-Fleet-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Java-Runtime-Fleet-Management_growth.svg">
+  </picture>
+</a>
